@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+</head>
+
+<body>
+
+    <center>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHbOCsyfR3fJS46eKEGbU_wtQvDr26ViJTxvIuwoU2mA&s"
+            alt="5R Fitness Gym Logo"
+            width="200"
+            height="150">
+
+        <h1>5R Fitness Gym</h1>
+        <h2>Application Form</h2>
+
+        <p>Welcome to 5R Fitness Gym. Join us to stay fit and healthy!</p>
+
+    </center>
+
+    <hr>
+
+    <form method="post" action="#">
+
+        <h1>Personal Information</h1>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your full name">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Address:</label>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <hr>
+
+        <h1>Membership Details</h1>
+
+        <label>Membership Type:</label>
+        <select name="membership">
+            <option value="">Select Membership</option>
+            <option value="Monthly">Monthly</option>
+            <option value="Quarterly">Quarterly</option>
+            <option value="Yearly">Yearly</option>
+        </select>
+        <br><br>
+
+        <label>Preferred Workout:</label>
+        <input type="checkbox" name="workout" value="Cardio"> Cardio
+        <input type="checkbox" name="workout" value="Weight Training"> Weight Training
+        <input type="checkbox" name="workout" value="Yoga"> Yoga
+        <br><br>
+
+        <label>Previous Gym Experience:</label>
+        <input type="radio" name="experience" value="Yes"> Yes
+        <input type="radio" name="experience" value="No"> No
+        <br><br>
+
+        <hr>
+
+        <h1>Declaration</h1>
+
+        <input type="checkbox" name="declaration">
+        I agree to the gym rules and regulations.
+        <br><br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
